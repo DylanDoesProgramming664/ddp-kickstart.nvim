@@ -1,5 +1,12 @@
 # kickstart.nvim
 
+> [!NOTE]
+> This is a fork of [kickstart.nvim](https://github.com/nvim-lua/kickstart.nvim)!
+> Only reason it doesn't say that on the github repo is because you can't fork twice, and my original fork was for a modified kickstart.nvim that works in termux for android.
+> You can find that fork at [kickstart.nvim-ddp-termux](https://github.com/DylanDoesProgramming664/kickstart.nvim-ddp-termux)
+> Basically gives me what I have on my manual config, with only a few additions and removals involved.
+> Great starting point for anyone who wants to get a base config and learn how to work with the [lazy.nvim](https://github.com/folke/lazy.nvim) package manager.
+
 ## Introduction
 
 A starting point for Neovim that is:
